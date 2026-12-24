@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "AzureFnEx1": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7167",
+      "launchBrowser": true
+    }
+  }
+}
